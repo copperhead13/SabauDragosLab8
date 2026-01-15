@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SabauDragosLab7.ListEntryPage"
+             Title="My Shopping Lists">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Add Shopping List" 
+                     Clicked="OnShopListAddedClicked" />
+    </ContentPage.ToolbarItems>
+
+    <VerticalStackLayout Padding="10" Spacing="10">
+        <Label Text="Your Shopping Lists" 
+               FontSize="24" 
+               FontAttributes="Bold"
+               TextColor="#2196F3" />
+        
+        <ListView x:Name="listView" 
+                  Margin="10" 
+                  ItemSelected="OnListViewItemSelected"
+                  HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Margin="5" 
+                               Padding="10" 
+                               CornerRadius="10" 
+                               BorderColor="#E0E0E0"
+                               HasShadow="True">
+                            <VerticalStackLayout Spacing="5">
+                                <Label Text="{Binding Description}" 
+                                       FontSize="16" 
+                                       FontAttributes="Bold"
+                                       TextColor="#333333" />
+                                <Label Text="{Binding Date, StringFormat='{0:dd/MM/yyyy HH:mm}'}" 
+                                       FontSize="12"
+                                       TextColor="#999999" />
+                            </VerticalStackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </VerticalStackLayout>
+
+</ContentPage>

@@ -1,0 +1,552 @@
+{
+  "version": 2,
+  "dgSpecHash": "ozBiLQB6ijA=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.controls\\10.0.1\\microsoft.maui.controls.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\10.0.1\\microsoft.maui.controls.build.tasks.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.controls.core\\10.0.1\\microsoft.maui.controls.core.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.controls.xaml\\10.0.1\\microsoft.maui.controls.xaml.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.core\\10.0.1\\microsoft.maui.core.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.essentials\\10.0.1\\microsoft.maui.essentials.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.graphics\\10.0.1\\microsoft.maui.graphics.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.graphics.win2d.winui.desktop\\10.0.1\\microsoft.maui.graphics.win2d.winui.desktop.10.0.1.nupkg.sha512",
+    "C:\\Users\\SRIM\\.nuget\\packages\\microsoft.maui.resizetizer\\10.0.1\\microsoft.maui.resizetizer.10.0.1.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages\\microsoft.windows.sdk.buildtools\\10.0.26100.1742\\microsoft.windows.sdk.buildtools.10.0.26100.1742.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Microsoft.Maui.Core 10.0.1 depends on Microsoft.Windows.SDK.BuildTools (>= 10.0.22621.756) but Microsoft.Windows.SDK.BuildTools 10.0.22621.756 was not found. Microsoft.Windows.SDK.BuildTools 10.0.26100.1742 was resolved instead.",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Windows.SDK.BuildTools",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NET.ILLink.Tasks. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.NET.ILLink.Tasks",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.Logging.Debug. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.Logging.Debug",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.Configuration. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.Configuration",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.DependencyInjection. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.DependencyInjection",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.Logging. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.Logging",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.Logging.Abstractions. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.Logging.Abstractions",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.DynamicAnimation. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.DynamicAnimation",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Extensions.Hosting.Abstractions. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Extensions.Hosting.Abstractions",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64",
+        "net10.0-ios26.1",
+        "net10.0-ios26.1/android-arm64",
+        "net10.0-ios26.1/android-x64",
+        "net10.0-ios26.1/iossimulator-x64",
+        "net10.0-ios26.1/maccatalyst-x64",
+        "net10.0-ios26.1/win-x64",
+        "net10.0-maccatalyst26.1",
+        "net10.0-maccatalyst26.1/android-arm64",
+        "net10.0-maccatalyst26.1/android-x64",
+        "net10.0-maccatalyst26.1/iossimulator-x64",
+        "net10.0-maccatalyst26.1/maccatalyst-x64",
+        "net10.0-maccatalyst26.1/win-x64",
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.Android.Glide. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.Android.Glide",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Lifecycle.LiveData. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Lifecycle.LiveData",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Navigation.Common. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Navigation.Common",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Navigation.Fragment. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Navigation.Fragment",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Navigation.Runtime. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Navigation.Runtime",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Navigation.UI. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Navigation.UI",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.SwipeRefreshLayout. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.SwipeRefreshLayout",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.Google.Android.Material. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.Google.Android.Material",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Activity. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Activity",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Browser. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Browser",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.AndroidX.Security.SecurityCrypto. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.AndroidX.Security.SecurityCrypto",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Xamarin.Google.Crypto.Tink.Android. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Xamarin.Google.Crypto.Tink.Android",
+      "targetGraphs": [
+        "net10.0-android36.0",
+        "net10.0-android36.0/android-arm64",
+        "net10.0-android36.0/android-x64",
+        "net10.0-android36.0/iossimulator-x64",
+        "net10.0-android36.0/maccatalyst-x64",
+        "net10.0-android36.0/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Graphics.Win2D. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Graphics.Win2D",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Web.WebView2. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Web.WebView2",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.WindowsAppSDK. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.WindowsAppSDK",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.IO.RecyclableMemoryStream. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.IO.RecyclableMemoryStream",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows10.0.19041/android-arm64",
+        "net10.0-windows10.0.19041/android-x64",
+        "net10.0-windows10.0.19041/iossimulator-x64",
+        "net10.0-windows10.0.19041/maccatalyst-x64",
+        "net10.0-windows10.0.19041/win-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Windows.SDK.NET.Ref. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "filePath": "C:\\Users\\SRIM\\Desktop\\Labs\\SabauDragosLab8\\SabauDragosLab8.csproj",
+      "libraryId": "Microsoft.Windows.SDK.NET.Ref",
+      "targetGraphs": [
+        "net10.0-windows10.0.19041"
+      ]
+    }
+  ]
+}

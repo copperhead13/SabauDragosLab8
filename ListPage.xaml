@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SabauDragosLab7.ListPage"
+             Title="Edit Shopping List">
+
+    <VerticalStackLayout Margin="20" Spacing="15" Padding="10">
+        
+        <Label Text="Shopping List Details" 
+               FontSize="22" 
+               FontAttributes="Bold"
+               TextColor="#2196F3" />
+
+        <Editor x:Name="descriptionEditor"
+                Placeholder="Enter the description of the shopping list" 
+                Text="{Binding Description}" 
+                HeightRequest="120"
+                FontSize="14"
+                BackgroundColor="#F5F5F5" />
+
+        <Frame Padding="10" 
+               CornerRadius="10" 
+               BorderColor="#E0E0E0">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Created/Modified Date:" 
+                       FontSize="12" 
+                       TextColor="#666666"
+                       FontAttributes="Bold" />
+                <Label Text="{Binding Date, StringFormat='{0:dd/MM/yyyy HH:mm:ss}'}" 
+                       FontSize="14" 
+                       TextColor="#2196F3" />
+            </VerticalStackLayout>
+        </Frame>
+
+        <Grid ColumnSpacing="10" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Button Text="Save" 
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    Padding="15"
+                    Clicked="OnSaveButtonClicked" />
+
+            <Button Grid.Column="1" 
+                    Text="Delete" 
+                    BackgroundColor="#f44336"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    Padding="15"
+                    Clicked="OnDeleteButtonClicked" />
+        </Grid>
+
+    </VerticalStackLayout>
+
+</ContentPage>
